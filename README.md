@@ -27,7 +27,3 @@ python tools/upload_waveform.py mywave.csv --name MINE # one period of samples i
 ```
 
 Add `--port <your port>` if the board isn't found. The waveform replaces the sawtooth slot until the board is reset.
-
-## More
-
-See `docs/report.pdf` for the full design, testing and results.
